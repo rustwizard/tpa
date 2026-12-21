@@ -14,3 +14,9 @@ curl -vd '{"term":"Flo", "locale":"en", "types": ["city", "airport"]}' \
 ```
 
 There is no tests due to lack of time for the exercise. If that's the issue I can write tests shortly.
+
+## License
+
+The original source code is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). This is a source-available license, not OSI-approved open source.
+
+Third-party dependencies and files retain their respective licenses.
